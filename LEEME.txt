@@ -1,0 +1,20 @@
+PAGINA DE CUMPLEAÑOS
+
+1. Descomprime la carpeta pagina_cumpleanos.
+   Mantén lily-garland.svg en la misma carpeta que index.html y styles.css.
+2. Copia tus fotografías y videos dentro de la carpeta "fotos".
+3. Pon tus fotos en "fotos" con nombres consecutivos: foto-1.jpeg, foto-2.png, foto-3.webp, foto-4.jpg, etc. La página busca hasta 100 fotos y prueba extensiones JPG, JPEG, PNG, WebP, GIF, AVIF y SVG automáticamente. Puedes usar una extensión distinta para cada foto. Si quieres mostrar más de 100, cambia "photoCount" en script.js.
+4. Para agregar videos, usa el nombre video-1.mp4 o registra cada video en la lista "videoMemories" de script.js con su ruta en src y un mensaje en caption. Se admiten MP4 y WebM con códecs compatibles con el navegador.
+5. El proyecto incluye musica/cumpleanos.mp4. Si lo reemplazas, usa un archivo de audio compatible (MP4 o MP3) y nómbralo cumpleanos.mp4 o cumpleanos.mp3.
+7. Abre index.html en Chrome o Edge.
+
+Al inicio verás un sobre sellado. El botón "Abrir tu carta" se moverá para que intentes atraparlo; después de cinco intentos quedará quieto y podrás abrirlo. Funciona con ratón, teclado y toques en el celular. Al abrirlo, saldrá una hoja doblada y se desplegará para revelar un mensaje personal antes de mostrar la felicitación. Cada una de las primeras 56 fotos tiene un mensaje propio; puedes personalizarlos en "photoCaptions" dentro de script.js.
+
+IMPORTANTE SOBRE LAS FOTOS Y LOS VIDEOS:
+La página no tiene un botón para agregar archivos: la persona que la vea solo podrá disfrutar el álbum. Para las fotos, basta con copiarlas dentro de "fotos" y nombrarlas foto-1, foto-2, foto-3 y así sucesivamente, conservando su extensión original y sin dejar números faltantes. La búsqueda termina al encontrar el primer número sin foto. La página prueba formatos comunes de imagen; el formato debe ser compatible con el navegador. Los mensajes de las primeras 56 fotos se pueden personalizar en "photoCaptions" dentro de script.js. Registra los videos en "videoMemories". Las fotos que no existan o no puedan mostrarse se omiten.
+
+IMPORTANTE SOBRE LA MUSICA:
+El archivo incluido debe contener una pista de audio compatible con el navegador. Publica o redistribuye el audio solo si tienes los derechos necesarios. El navegador inicia la música después de que la persona complete el reto y pulse "Abrir tu carta".
+
+PERSONALIZAR EL MENSAJE:
+Abre index.html y busca los párrafos dentro de <article class="letter"> para cambiar el mensaje, si lo deseas.
